@@ -163,3 +163,6 @@ or method-level.
 ### 4.3. Methods
 
 Method names MUST be declared in `camelCase()`.
+
+
+[Home link](https://github.com/ajospino/TechSavies/wiki)
