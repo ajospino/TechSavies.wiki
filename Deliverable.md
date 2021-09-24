@@ -1,4 +1,5 @@
 Logo:
+
 ![TechSavies logo](https://i.imgur.com/VL223Kt.png)
 
 Verbal model:
@@ -7,6 +8,7 @@ The project consists of developing a store that is capable of creating, selling 
 Ideally, the application
 
 Class diagram:
-![TechSavies Class diagram](https://drive.google.com/file/d/1jb41G7DRgeKD0rexqSEEs7au9GPyXsVg/view?usp=sharing)
+
+![TechSavies Class diagram](https://i.imgur.com/4jIdbBe.png)
 
 Architecture diagram:
