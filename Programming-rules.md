@@ -5,6 +5,7 @@
 - Do not interact with the View from here
 
 # View rules
-- No PHP code directly on the view, only blade
+- No PHP code directly on the view, only Blade
+- Every View must extend from the master layout
 
 [Home link](https://github.com/ajospino/TechSavies/wiki)
