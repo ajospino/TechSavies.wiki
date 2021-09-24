@@ -12,3 +12,6 @@ Ideally, the application
 ![TechSavies Class diagram](https://i.imgur.com/4jIdbBe.png)
 
 # Architecture diagram:
+
+
+[Home link](https://github.com/ajospino/TechSavies/wiki)
