@@ -9,6 +9,6 @@ Members of the team:
 - Alfredo Ospino
 
 Links:
-* Deliverable
-* Programming style guide
-* Programming rules
+* [Deliverable](https://github.com/ajospino/TechSavies/wiki/Deliverable)
+* [Programming style guide](https://github.com/ajospino/TechSavies/wiki/Programming-style-guide)
+* [Programming rules](https://github.com/ajospino/TechSavies/wiki/Programming-rules)
