@@ -13,7 +13,7 @@ The benefits of this implementation are mainly two things; the web application a
 
 # Class diagram
 
-![TechSavies Class diagram](https://i.imgur.com/fSci7Vf.png)
+![TechSavies Class diagram](https://i.imgur.com/Nh6FdeW.png)
 
 # Architecture diagram
 Pending
