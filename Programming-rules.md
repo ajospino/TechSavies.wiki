@@ -1,41 +1,41 @@
-# Reglas Generales
-* Siempre usar getters y setters:
-   * Porque permiten añadir comportamiento.
-   * Así solo existe un único punto de acceso.
-   * Atributos siempre privados.
-* Coloque la información del autor del código de cada archivo en la parte de arriba de cada archivo (como un comentario).
+# General Rules
+* Always use getters and setters:
+   * Because they allow you to add behavior.
+   * So there is only a single access point.
+   * Always private attributes.
+* Place the author information of the code of each file at the top of each file (as a comment).
 
-# Reglas controladores
-* Nunca hacer echo desde los controladores.
-* Siempre heredar de Controller.
-* Validaciones no en controlador. Validaciones en modelo:
-  * Así siempre valido desde un mismo lugar.
-  * Cuando tengo distintos controladores que necesitan validar una misma clase, es mejor que las validaciones estén solo en el modelo.
+# Controller rules
+* Never echo from controllers.
+* Always inherit from Controller.
+* Validations not in controller. Validations in model:
+  * So I always validate from the same place.
+  * When I have different controllers that need to validate the same class, it is better that the validations are only in the model.
 
-# Reglas modelos
-* Siempre definir setters y getters.
-* Poner siempre comentario que indique los atributos de la clase.
-* Siempre heredar de Model.
-* Nombre de modelo siempre en singular.
-* Agregar método de validación de campos que se debe llamar antes de crear cada modelo.
+# Model rules
+* Always define setters and getters.
+* Always put a comment indicating the attributes of the class.
+* Always inherit from Model.
+* Model name always in singular.
+* Add field validation method that must be called before creating each model.
 
-# Reglas vistas
-* Siempre archivos .blade.php.
-* Nunca mezclar PHP con HTML.
-* Siempre heredar de layouts/master.blade.php.
-* Usar todos los métodos disponibles en la vista. No recaer siempre en el controlador, a menos que afecte de manera significativa el performance.
-* No cargar instancias de modelos dinámicamente (en runtime) cuando no es necesario:
-  * En la vista se necesitan varias instancias de un modelo A, y también se necesitan sus instancias de otro modelo asocioado B.
-  * Desde el controlador solo se cargan todas las instancias del modelo A pero no los de B.
-  * Esto hace que la vista tenga que hacer transacciones con la BD para cargar las instancias de B asociadas a las instancias de B.
-  * Esto se soluciona cargando las instances de B junto con las de A desde el controlador para enviarse a la vista.
+# Rules seen
+* Always use .blade.php files.
+* Never mix PHP with HTML.
+* Always inherit from layouts/master.blade.php.
+* Use all methods available in the view. Do not always fall back to the controller, unless it significantly affects performance.
+* Do not load model instances dynamically (in runtime) when it is not necessary:
+  * Several instances of a model A are needed in the view, and its instances of another associated model B are also needed.
+  * From the controller only all the instances of model A are loaded, but not those of B.
+  * This causes the view to have to make transactions with the DB to load the instances of B associated to the instances of B.
+  * This is solved by loading the instances of B together with those of A from the controller to be sent to the view.
 
-# Reglas migraciones
-* Nombres de archivos de migraciones con fechas siempre correctas.
-* Nombres de tablas en bases de datos siempre en plural (modelos siempre en singular).
+# Migration rules
+* Migration file names with always correct dates.
+* Names of tables in databases always in plural (models always in singular).
 
-# Reglas rutas
-* Toda ruta debe estar asociada a un método de algún controlador.
-* Siempre seguir el mismo formato de las primeras rutas. Mantener la uniformidad.
+# Rules routes
+* Every route must be associated to a method of some controller.
+* Always follow the same format of the first routes. Maintain uniformity.
 
 [Home link](https://github.com/ajospino/TechSavies/wiki)
