@@ -1,8 +1,8 @@
 # Reglas Generales
 * Siempre usar getters y setters:
-** Porque permiten añadir comportamiento.
-** Así solo existe un único punto de acceso.
-** Atributos siempre privados.
+* * *  Porque permiten añadir comportamiento.
+* Así solo existe un único punto de acceso.
+* Atributos siempre privados.
 * Coloque la información del autor del código de cada archivo en la parte de arriba de cada archivo (como un comentario).
 
 # Reglas controladores
