@@ -15,7 +15,7 @@ The benefits of this implementation are mainly two things; the web application a
 ![TechSavies Class diagram](https://i.imgur.com/sXdTCer.jpg)
 
 # Architecture diagram
-![TechSavies Architecture diagram](https://i.imgur.com/oY5QMOK.jpg)
+![TechSavies Architecture diagram](https://i.imgur.com/Rbv77v3.jpg)
 
 
 [Home link](https://github.com/ajospino/TechSavies/wiki)
