@@ -12,8 +12,7 @@ Actors involved: TechSavies team members, ST0261 course's professor, ST0261 cour
 The benefits of this implementation are mainly two things; the web application advantages such as accessible from any device, only requires internet, and no previous installation of any software. Also, the advantages of PHP and Laravel, with the latter being one of the most popular programming languages this project could really be of use to anybody that wishes to do something similar, on top of the advantages of the MVC architecture presented by Laravel.
 
 # Class diagram
-
-![TechSavies Class diagram](https://imgur.com/sXdTCer)
+![TechSavies Class diagram](https://i.imgur.com/sXdTCer.jpg)
 
 # Architecture diagram
 ![TechSavies Architecture diagram](https://i.imgur.com/Rbv77v3.jpg)
